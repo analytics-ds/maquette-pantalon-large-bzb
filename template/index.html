@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Template de PLP BZB</title>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url("../assets/fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcviYwYZ8UA3.woff2") format("woff2")}
+@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2") format("woff2")}
+:root{--noir:#000;--texte:#212529;--gris:#707070;--trait:#e9e9e9;--fond-gris:#f2f0ed;--beige:#f7f1e6;--vert:#173f33;--orange:#ff6900}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--texte);font:400 14px/1.5 Roboto,sans-serif}
+.top{border-bottom:1px solid var(--trait)}
+.top__in{max-width:1440px;margin:0 auto;padding:18px 40px;display:flex;align-items:center;gap:40px}
+.top__in img{height:20px}
+.top__search{flex:1;max-width:620px;height:40px;border:1px solid #bbbdbf}
+.top__nav{max-width:1440px;margin:0 auto;padding:14px 40px;display:flex;gap:28px;justify-content:center;font:500 12px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--noir)}
+.head{max-width:1440px;margin:0 auto;padding:36px 40px 8px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.head h1{margin:0;font:500 34px/1.15 Inter,sans-serif;color:var(--noir)}
+.head p{margin:8px 0 0;font-size:15px;color:var(--gris);max-width:760px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.who{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.04em;padding:6px 10px;border-radius:32px;white-space:nowrap}
+.who--ds{background:var(--noir);color:#fff}
+.who--bzb{background:var(--vert);color:#fff}
+.who--ocs{background:#fff;color:var(--noir);border:1px solid var(--noir)}
+.wrap{max-width:1440px;margin:0 auto;padding:24px 40px 60px}
+.zone{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px;padding:12px 0;border-top:1px dashed #d6d2cc}
+.zone:first-child{border-top:0}
+.wf{min-width:0}
+.lab{background:var(--beige);border-radius:4px;padding:12px 16px;align-self:start}
+.lab__h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.num{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--noir);color:#fff;font:700 13px/26px Inter,sans-serif;text-align:center}
+.lab__h b{font:600 16px/1.2 Inter,sans-serif;color:var(--noir)}
+.lab dl{margin:0;display:grid;grid-template-columns:70px 1fr;gap:5px 10px;font-size:13px;line-height:1.4}
+.lab dt{font:600 11px/1.6 Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--gris)}
+.lab dd{margin:0;color:var(--texte)}
+.lab dd .who{margin:0 4px 4px 0}
+/* fil de fer */
+.bar{height:12px;border-radius:2px;background:var(--trait)}
+.crumb{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--gris)}
+.crumb span:last-child{color:var(--noir)}
+.crumb i{font-style:normal;color:#bbb}
+.h1demo{font:500 30px/1.2 Inter,sans-serif;color:var(--noir);margin:0}
+.h1demo small{display:block;margin-top:6px;font:400 12px/1.4 Roboto,sans-serif;color:var(--gris)}
+.bref{border-left:3px solid var(--noir);padding:4px 0 4px 14px;max-width:760px;font-size:15px;line-height:1.55;color:var(--texte)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:#1d1d1b;color:#fff;border-radius:4px;padding:10px 18px;font:400 14px/1 Roboto,sans-serif}
+.pill--on{background:var(--orange)}
+.grid{display:grid;grid-template-columns:150px 1fr;gap:20px}
+.side .bar{margin-bottom:10px}
+.side .bar:nth-child(3n){width:70%}
+.prods{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.card .img{aspect-ratio:2/3;background:var(--fond-gris)}
+.card .bar{margin-top:8px;height:9px}
+.card .bar+.bar{width:45%}
+.pagi{display:flex;gap:6px;justify-content:center;margin-top:16px}
+.pagi span{width:28px;height:28px;border:1px solid var(--trait);display:grid;place-items:center;font-size:12px}
+.pagi span:first-child{background:var(--noir);color:#fff;border-color:var(--noir)}
+.guide h3{margin:0 0 8px;font:500 18px/1.3 Inter,sans-serif;color:var(--noir)}
+.guide .bar{margin-bottom:8px;height:9px}
+.guide .bar.s{width:82%}
+.tbl{display:grid;grid-template-columns:repeat(4,1fr);margin:14px 0 16px;border:1px solid var(--trait);font-size:12px}
+.tbl div{padding:8px 10px;border-bottom:1px solid var(--trait)}
+.tbl .th{background:var(--beige);font:600 12px/1.3 Inter,sans-serif;color:var(--noir)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.faq div{display:flex;justify-content:space-between;align-items:center;padding:13px 2px;border-bottom:1px solid var(--trait);font:500 14px/1.3 Inter,sans-serif;color:var(--noir)}
+.faq div:first-child{border-top:1px solid var(--trait)}
+.faq div::after{content:"+";width:24px;height:24px;border:1px solid var(--noir);border-radius:50%;display:grid;place-items:center;font-weight:400}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.links h4{margin:0 0 10px;font:600 12px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--gris)}
+.links ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.links li{border:1px solid var(--noir);border-radius:32px;padding:8px 14px;font-size:13px;color:var(--noir)}
+.links li.g{border-radius:4px;background:var(--beige);border-color:var(--beige)}
+.code{background:#232323;color:#f7f1e6;border-radius:4px;padding:14px 16px;font:400 12px/1.6 ui-monospace,Menlo,monospace;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.code b{color:#fff;font-weight:600}
+.code span{color:#bfb8ab}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="top__in"><img src="../assets/www.b-z-b.com/on/demandware.static/-/Sites/default/dw33ac086c/BZB-logo.svg" alt="BZB"><div class="top__search"></div></div>
+  <div class="top__nav"><span>Femme</span><span>Homme</span><span>Nouvelle collection</span><span>Jeans</span></div>
+</div>
+
+<div class="head">
+  <div>
+    <h1>Template de PLP attendu pour BZB</h1>
+    <p>Ordre des zones d’une page catégorie, de haut en bas, avec ce que chaque zone doit contenir et qui la remplit.</p>
+  </div>
+  <div class="legend"><span class="who who--ds">datashake</span><span class="who who--bzb">e-merch BZB</span><span class="who who--ocs">OCS</span></div>
+</div>
+
+<div class="wrap">
+
+  <section class="zone">
+    <div class="wf"><div class="crumb"><span>Vêtements</span><i>›</i><span>Homme</span><i>›</i><span>Bas homme</span><i>›</i><span>Pantalon large</span></div></div>
+    <div class="lab"><div class="lab__h"><span class="num">1</span><b>Fil d’Ariane</b></div><dl>
+      <dt>Rôle</dt><dd>Situer la page dans le silo</dd>
+      <dt>Attendu</dt><dd>3 à 4 niveaux, tous cliquables sauf le dernier</dd>
+      <dt>Qui</dt><dd><span class="who who--ocs">OCS</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><p class="h1demo">Pantalon large homme<small>H1 unique, mot pour mot la requête la plus cherchée</small></p></div>
+    <div class="lab"><div class="lab__h"><span class="num">2</span><b>H1</b></div><dl>
+      <dt>Rôle</dt><dd>Porter la requête exacte</dd>
+      <dt>Attendu</dt><dd>1 seul, 2 à 5 mots, le mot des internautes</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="bref">Deux phrases qui disent ce que la page propose et donnent le conseil d’achat principal, avant les produits.</div></div>
+    <div class="lab"><div class="lab__h"><span class="num">3</span><b>En bref</b></div><dl>
+      <dt>Rôle</dt><dd>Donner une réponse que Google et les IA reprennent</dd>
+      <dt>Attendu</dt><dd>2 phrases, 200 à 300 caractères</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span><span class="who who--bzb">e-merch BZB</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="pills"><span class="pill pill--on">Tout voir</span><span class="pill">Jean large</span><span class="pill">Cargo</span><span class="pill">Jogging large</span><span class="pill">Wide leg</span><span class="pill">À pinces</span><span class="pill">Baggy</span><span class="pill">Lin</span></div></div>
+    <div class="lab"><div class="lab__h"><span class="num">4</span><b>Pastilles de sous-catégories</b></div><dl>
+      <dt>Rôle</dt><dd>Mener vers les sous-pages avec les mots des recherches</dd>
+      <dt>Attendu</dt><dd>6 à 10 liens en dur, ordre selon la saison</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span><span class="who who--bzb">e-merch BZB</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="grid">
+      <div class="side"><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+      <div><div class="prods">
+        <div class="card"><div class="img"></div><div class="bar"></div><div class="bar"></div></div><div class="card"><div class="img"></div><div class="bar"></div><div class="bar"></div></div><div class="card"><div class="img"></div><div class="bar"></div><div class="bar"></div></div><div class="card"><div class="img"></div><div class="bar"></div><div class="bar"></div></div><div class="card"><div class="img"></div><div class="bar"></div><div class="bar"></div></div>
+      </div><div class="pagi"><span>1</span><span>2</span><span>3</span></div></div>
+    </div></div>
+    <div class="lab"><div class="lab__h"><span class="num">5</span><b>Grille produit</b></div><dl>
+      <dt>Rôle</dt><dd>Montrer des produits fidèles au H1</dd>
+      <dt>Attendu</dt><dd>24 produits par page, pagination en liens ?page=2</dd>
+      <dt>Qui</dt><dd><span class="who who--bzb">e-merch BZB</span><span class="who who--ocs">OCS</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf guide">
+      <h3>Quelle coupe choisir ?</h3>
+      <div class="bar"></div><div class="bar s"></div>
+      <div class="tbl"><div class="th">Coupe</div><div class="th">Forme</div><div class="th">Allure</div><div class="th">Avec quoi</div><div>Wide leg</div><div>Droite</div><div>Rétro</div><div>Sneakers</div><div>Cargo</div><div>Poches</div><div>Streetwear</div><div>Hoodie</div></div>
+      <h3>Comment le porter ?</h3>
+      <div class="bar"></div><div class="bar"></div><div class="bar s"></div>
+    </div>
+    <div class="lab"><div class="lab__h"><span class="num">6</span><b>Guide d’achat avec tableau</b></div><dl>
+      <dt>Rôle</dt><dd>Couvrir les questions d’avant achat</dd>
+      <dt>Attendu</dt><dd>600 à 1 000 mots, H2 en questions, 1 tableau, score corpus 80 ou plus</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="faq"><div>Le pantalon large est-il encore à la mode ?</div><div>Quelles chaussures avec un pantalon large homme ?</div><div>Un pantalon large convient-il aux petits gabarits ?</div><div>Quelle différence avec un pantalon oversize ?</div><div>Comment l’entretenir ?</div></div></div>
+    <div class="lab"><div class="lab__h"><span class="num">7</span><b>FAQ en accordéon</b></div><dl>
+      <dt>Rôle</dt><dd>Répondre aux questions longues posées à Google et aux IA</dd>
+      <dt>Attendu</dt><dd>5 questions, réponses de 40 à 60 mots, présentes dans le HTML</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span><span class="who who--ocs">OCS</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="links">
+      <div><h4>Catégories voisines</h4><ul><li>Jean baggy homme</li><li>Pantalon cargo homme</li><li>Jogging homme</li><li>Chino homme</li></ul></div>
+      <div><h4>Guides</h4><ul><li class="g">Comment porter un pantalon large homme ?</li><li class="g">Guide denim homme</li></ul></div>
+    </div></div>
+    <div class="lab"><div class="lab__h"><span class="num">8</span><b>Maillage interne</b></div><dl>
+      <dt>Rôle</dt><dd>Relier la page à son silo et aux guides</dd>
+      <dt>Attendu</dt><dd>4 à 6 PLP voisines et 2 guides, ancres exactes</dd>
+      <dt>Qui</dt><dd><span class="who who--ds">datashake</span><span class="who who--bzb">e-merch BZB</span></dd></dl></div>
+  </section>
+
+  <section class="zone">
+    <div class="wf"><div class="code">
+      <div><b>BreadcrumbList</b><br><span>4 niveaux du fil d’Ariane</span></div>
+      <div><b>ItemList</b><br><span>les produits de la page 1</span></div>
+      <div><b>FAQPage</b><br><span>les 5 questions et réponses</span></div>
+    </div></div>
+    <div class="lab"><div class="lab__h"><span class="num">9</span><b>Données structurées</b></div><dl>
+      <dt>Rôle</dt><dd>Décrire la page aux moteurs et aux IA</dd>
+      <dt>Attendu</dt><dd>3 blocs JSON-LD, générés par le gabarit</dd>
+      <dt>Qui</dt><dd><span class="who who--ocs">OCS</span></dd></dl></div>
+  </section>
+
+</div>
+</body>
+</html>
